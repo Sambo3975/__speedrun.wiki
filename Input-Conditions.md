@@ -45,17 +45,31 @@ The built-in conditions provided by this library are explained below.
 
 These conditions are the simplest of checks. They do not take any arguments.
 
-| Name | Meaning | Description |
+| Condition | Meaning | Description |
 | - | - | - |
-| `mu` | Moving Up | Passes when the player begins to have a y-speed less than 0 |
-| `md` | Moving Down | Passes when the player begins to have a y-speed greater than or equal to 0 and is not on the ground (this is so walking down a slope doesn't count as passing) |
-| `ml` | Moving Left | Passes when the player begins to have an x-speed less than or equal to 0 |
-| `mr` | Moving Right | Passes when the player begins to have an x-speed greater than or equal to 0 |
-| `tg` | Touching Ground | Passes when the player begins touching the ground. Standing on an NPC does not count as passing. Use `snpc` for that |
-| `ntg` | Not Touching Ground | Passes when the player stops touching the ground |
-| `snpc` | Standing on NPC | Passes when the player is standing on an NPC |
-| `hnpc` | Holding NPC | Passes when the player is holding an NPC |
-| `mb` | Message Box | Passes when a message box is displayed |
-| `cl` | Climbing | Passes when the player is climbing |
-| `fs` | Forced State | Passes when the player's `forcedState` field is not equal to FORCEDSTATE_NONE |
-| `nfs` | No Forced State | Passes when the player's `forcedState` field is equal to FORCEDSTATE_NONE |
+| `{"mu"}` | Moving Up | Passes when the player begins to have a y-speed less than 0 |
+| `{"md"}` | Moving Down | Passes when the player begins to have a y-speed greater than or equal to 0 and is not on the ground (this is so walking down a slope doesn't count as passing) |
+| `{"ml"}` | Moving Left | Passes when the player begins to have an x-speed less than or equal to 0 |
+| `{"mr"}` | Moving Right | Passes when the player begins to have an x-speed greater than or equal to 0 |
+| `{"tg"}` | Touching Ground | Passes when the player begins touching the ground. Standing on an NPC does not count as passing. Use `snpc` for that |
+| `{"ntg"}` | Not Touching Ground | Passes when the player stops touching the ground |
+| `{"snpc"}` | Standing on NPC | Passes when the player is standing on an NPC |
+| `{"hnpc"}` | Holding NPC | Passes when the player is holding an NPC |
+| `{"mb"}` | Message Box | Passes when a message box is displayed |
+| `{"cl"}` | Climbing | Passes when the player is climbing |
+| `{"fs"}` | Forced State | Passes when the player's `forcedState` field is not equal to FORCEDSTATE_NONE |
+| `{"nfs"}` | No Forced State | Passes when the player's `forcedState` field is equal to FORCEDSTATE_NONE |
+| `{"iw"}` | In Water | Passes when the player is in water |
+| `{"niw"}` | Not in Water | Passes when the player is not in water |
+| `{"dead"}` | Dead | Passes when the player dies |
+
+### Comparison Conditions
+
+These conditions compare a field in the player object to a given value. For each of these, the `comparator` argument may be a string containing one of the following; `<`, `<=`, `==`, `~=`, `>=`, `>`. Each works as you might expect. For example, the condition `{"x",">=",-200000}` would pass if the player's x-position was -200,000 or greater.
+
+| Condition | Meaning | Description |
+| - | - | - |
+| `{"x", comparator, value}` | X | Passes when `player.x <comparator> <value>` evaluates to true |
+| `{"y", comparator, value}` | Y | Passes when `player.y <comparator> <value>` evaluates to true |
+| `{"sx", comparator, value}` | Speed X | Passes when `player.speedX <comparator> <value>` evaluates to true |
+| `{"sy", comparator, value}` | Speed X | Passes when `player.speedY <comparator> <value>` evaluates to true |
