@@ -93,7 +93,7 @@ To enable it, uncomment lines 527, 528, and 570, and comment out line 568 in `sp
 
 Input instructions tell the TASBot what to do in a section or level. Each instruction has the following structure: `inputs,{condition},`. The input code consists of zero or more characters. Each character represents a single key in the `player.keys` table. You can view a list of these characters and their meanings [here](https://github.com/Sambo3975/__speedrun/wiki/Player-Input-Codes).
 
-In the place of an instruction, you may also use a special form (***ADD LINK***). These special forms allow for loops and conditional branching within the instructions.
+In the place of an instruction, you may also use a [special form](https://github.com/Sambo3975/__speedrun/wiki/Special-Forms). These special forms allow for loops and conditional branching within the instructions.
 
 There are many types of input conditions. Go to [this page](https://github.com/Sambo3975/__speedrun/wiki/Using-the-TASBot) for more information.
 
