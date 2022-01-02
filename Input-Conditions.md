@@ -73,3 +73,12 @@ These conditions compare a field in the player object to a given value. For each
 | `{"y", comparator, value}` | Y | Passes when `player.y <comparator> <value>` evaluates to true |
 | `{"sx", comparator, value}` | Speed X | Passes when `player.speedX <comparator> <value>` evaluates to true |
 | `{"sy", comparator, value}` | Speed X | Passes when `player.speedY <comparator> <value>` evaluates to true |
+
+### Composite Conditions
+
+These conditions allow you to combine other conditions in various ways.
+
+| Condition | Description |
+| - | - |
+| `{"or", condition, ...}` | Takes any number of arguments. Passes when at least one of the given conditions passes |
+| `{"and", condition, ...}` | Takes any number of arguments. Passes when all of the given conditions pass. You should use a list of conditions instead if the order in which the conditions will be passed is known. |
