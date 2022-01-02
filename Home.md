@@ -62,7 +62,7 @@ return {
 
 ### Level-wide inputs
 
-This stores inputs for the whole level in a single list. This should only be used in a limited set of circumstances, such as on a world map. To use this mode, set the `global` key in your table. This results in a file like this:
+This stores inputs for the whole level in a single list. This should only be used in a limited set of circumstances, such as on a custom world map level made with [MrDoubleA's smwMap library](https://www.supermariobrosx.org/forums/viewtopic.php?f=101&t=26919). *Note that this library currently does not support SMBX 1.3-style world maps.* To use this mode, set the `global` key in your table. This results in a file like this:
 
 ```lua
 return {
