@@ -51,6 +51,11 @@ These conditions are the simplest of checks. They do not take any arguments.
 | `md` | Moving Down | Passes when the player begins to have a y-speed greater than or equal to 0 and is not on the ground (this is so walking down a slope doesn't count as passing) |
 | `ml` | Moving Left | Passes when the player begins to have an x-speed less than or equal to 0 |
 | `mr` | Moving Right | Passes when the player begins to have an x-speed greater than or equal to 0 |
-| `tg` | Touching Ground | Passes when the player begins touching the ground. Standing on an NPC does not count as passing. Use `snpc` for that. |
+| `tg` | Touching Ground | Passes when the player begins touching the ground. Standing on an NPC does not count as passing. Use `snpc` for that |
 | `ntg` | Not Touching Ground | Passes when the player stops touching the ground |
-| `mb` | 
+| `snpc` | Standing on NPC | Passes when the player is standing on an NPC |
+| `hnpc` | Holding NPC | Passes when the player is holding an NPC |
+| `mb` | Message Box | Passes when a message box is displayed |
+| `cl` | Climbing | Passes when the player is climbing |
+| `fs` | Forced State | Passes when the player's `forcedState` field is not equal to FORCEDSTATE_NONE |
+| `nfs` | No Forced State | Passes when the player's `forcedState` field is equal to FORCEDSTATE_NONE |
